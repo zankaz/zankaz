@@ -2,7 +2,7 @@
 
 ⠀ ⠀ ⠀ O1 ⠀ ⠀ 𓊆ྀི❤︎𓊇ྀི ⠀ ། ⠀ Navigation⠀ :⠀⠀![](https://files.catbox.moe/f68cft.gif)
 
-⠀ ⠀ [Rentry](https://rentry.co/Follogusts) [Atabook](https://zankaz.atabook.org/) [AlterSpring](https://alterspring.org/@zankaz)
+⠀ ⠀ [Rentry](https://rentry.co/Follogusts) [Atabook](https://zankaz.atabook.org/) [AlterSpring](https://alterspring.org/@zankaz) [Carrd](https://irlzanka.carrd.co/)
 
 
 ︶† ݁ ⠀︶︶ ∔︶︶ ⠀ ݁ †︶︶ ⠀ ݁ †︶︶† ݁ ⠀︶︶ ∔︶︶ ⠀ ݁ †︶
